@@ -1,0 +1,27 @@
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\bin\Debug\DAL.dll
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\bin\Debug\DAL.pdb
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\bin\Debug\DTO.dll
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\bin\Debug\DTO.pdb
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\obj\Debug\DAL.dll
+D:\workspace\workspace\TH_web\D_A\do_an_1\QL_QUAN_AN\DAL\obj\Debug\DAL.pdb
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\bin\Debug\DAL.dll
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\bin\Debug\DAL.pdb
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\bin\Debug\DTO.dll
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\bin\Debug\DTO.pdb
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\obj\Debug\DAL.csproj.Up2Date
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\obj\Debug\DAL.dll
+C:\Users\Do Duc Thuy\Desktop\caidat\QL_quan_an\DAL\obj\Debug\DAL.pdb
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\bin\Debug\DAL.dll
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\bin\Debug\DAL.pdb
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\bin\Debug\DTO.dll
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\bin\Debug\DTO.pdb
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\obj\Debug\DAL.csproj.CopyComplete
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\obj\Debug\DAL.dll
+C:\Users\tn097\OneDrive\Máy tính\QL_quan_an\DAL\obj\Debug\DAL.pdb

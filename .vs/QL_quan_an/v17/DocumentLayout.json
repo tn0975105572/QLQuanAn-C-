@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UcOder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GUI\\ChucNangHome\\UcOder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UC_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GUI\\ChucNangHome\\UC_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\gui\\chucnanghome\\uc_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gui\\chucnanghome\\uc_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\gui\\chucnanghome\\ucqlnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gui\\chucnanghome\\ucqlnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\gui\\chucnanghome\\ucmonan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gui\\chucnanghome\\ucmonan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\gui\\chucnanghome\\ucoder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gui\\chucnanghome\\ucoder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\gui\\chucnanghome\\ucqlban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gui\\chucnanghome\\ucqlban.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\DAL\\Ban_DAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DAL\\Ban_DAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\BUS\\Ban_BUS.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BUS\\Ban_BUS.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UcOder.cs",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UcOder.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UcOder.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UcOder.cs",
+              "RelativeToolTip": "GUI\\ChucNangHome\\UcOder.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAUwNkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:14:29.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UC_thongke.cs",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UC_thongke.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UC_thongke.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UC_thongke.cs",
+              "RelativeToolTip": "GUI\\ChucNangHome\\UC_thongke.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAArwMgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:09:32.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_thongke.cs [Design]",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UC_thongke.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UC_thongke.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UC_thongke.cs [Design]",
+              "RelativeToolTip": "GUI\\ChucNangHome\\UC_thongke.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:09:25.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UCQLnhanvien.cs [Design]",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UCQLnhanvien.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UCQLnhanvien.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UCQLnhanvien.cs [Design]",
+              "RelativeToolTip": "GUI\\ChucNangHome\\UCQLnhanvien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:09:01.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UCMonAn.cs [Design]",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UCMonAn.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UCMonAn.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UCMonAn.cs [Design]",
+              "RelativeToolTip": "GUI\\ChucNangHome\\UCMonAn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:08:46.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UcOder.cs [Design]",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UcOder.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UcOder.cs",
+              "ToolTip": "C:\\Users\\Do Duc Thuy\\Desktop\\QuanLyQuanAn\\QL_quan_an\\GUI\\ChucNangHome\\UcOder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:08:11.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UCqlban.cs [Design]",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UCqlban.cs",
+              "RelativeDocumentMoniker": "GUI\\ChucNangHome\\UCqlban.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\GUI\\ChucNangHome\\UCqlban.cs [Design]",
+              "RelativeToolTip": "GUI\\ChucNangHome\\UCqlban.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T02:08:59.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ban_DAL.cs",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\DAL\\Ban_DAL.cs",
+              "RelativeDocumentMoniker": "DAL\\Ban_DAL.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\DAL\\Ban_DAL.cs",
+              "RelativeToolTip": "DAL\\Ban_DAL.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwC4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T01:56:19.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ban_BUS.cs",
+              "DocumentMoniker": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\BUS\\Ban_BUS.cs",
+              "RelativeDocumentMoniker": "BUS\\Ban_BUS.cs",
+              "ToolTip": "E:\\c\u00E1c btl \u0111\u00E3 l\u00E0m c\u00E1c m\u00F4n\\Doan1\\QL_quan_an\\BUS\\Ban_BUS.cs",
+              "RelativeToolTip": "BUS\\Ban_BUS.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-04T01:55:47.844Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
